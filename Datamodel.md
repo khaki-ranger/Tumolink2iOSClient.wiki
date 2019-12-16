@@ -6,6 +6,7 @@
 |email |String |  |
 |username |String |  |
 |imageUrl |String |  |
+|hasSetupAccount |Boolean |  |
 |isActive |Boolean |  |
 |timeStamp |TimeStamp |  |
 
