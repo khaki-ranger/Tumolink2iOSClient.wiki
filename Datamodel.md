@@ -8,9 +8,10 @@
 |imageUrl |String |  |
 |hasSetupAccount |Boolean |  |
 |isActive |Boolean |  |
-|isApproved |Boolean |承認されていることを表現、Spotsのサブコレクションの中で利用  |
+|isApproved |Boolean |承認されていることを表現、spotsのサブコレクションの中で利用  |
 |timeStamp |TimeStamp |  |
 |informations |Collection |サブコレクション  |
+|mySpots |Collection |サブコレクション  承認されているSpotを格納|
 
 ### informations（usersのサブコレクション）
 
