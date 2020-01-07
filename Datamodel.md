@@ -8,6 +8,19 @@
 |imageUrl |String |  |
 |hasSetupAccount |Boolean |  |
 |isActive |Boolean |  |
+|isApproved |Boolean |承認されていることを表現、Spotsのサブコレクションの中で利用  |
+|timeStamp |TimeStamp |  |
+|informations |Collection |サブコレクション  |
+
+### informations（usersのサブコレクション）
+
+| 名前 | 型 | 備考 |
+----|----|----
+|id |String |  |
+|type |String |  |
+|from |String |  |
+|isRead |Boolean |  |
+|isActive |Boolean |  |
 |timeStamp |TimeStamp |  |
 
 ### spots
@@ -24,6 +37,7 @@
 |images |Array  |  |
 |isActive |Boolean |  |
 |timeStamp |TimeStamp |  |
+|members |Collection |サブコレクション、Userモデルを格納  |
 
 ### tumoli
 
@@ -37,27 +51,5 @@
 |startTime |TimeStamp |  |
 |endTime |TimeStamp |  |
 |images |Array  |  |
-|isActive |Boolean |  |
-|timeStamp |TimeStamp |  |
-
-### spotuser
-
-| 名前 | 型 | 備考 |
-----|----|----
-|id |String |  |
-|userId |String |  |
-|spotId |String |  |
-|isApproved |Boolean |  |
-|isActive |Boolean |  |
-|timeStamp |TimeStamp |  |
-
-### informations
-
-| 名前 | 型 | 備考 |
-----|----|----
-|id |String |  |
-|type |String |  |
-|from |String |  |
-|isRead |Boolean |  |
 |isActive |Boolean |  |
 |timeStamp |TimeStamp |  |
