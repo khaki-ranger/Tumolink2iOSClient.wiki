@@ -51,3 +51,13 @@
 |isActive |Boolean |  |
 |timeStamp |TimeStamp |  |
 
+### informations
+
+| 名前 | 型 | 備考 |
+----|----|----
+|id |String |  |
+|type |String |  |
+|from |String |  |
+|isRead |Boolean |  |
+|isActive |Boolean |  |
+|timeStamp |TimeStamp |  |
