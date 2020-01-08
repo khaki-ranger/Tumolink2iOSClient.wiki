@@ -8,10 +8,8 @@
 |imageUrl |String |  |
 |hasSetupAccount |Boolean |  |
 |isActive |Boolean |  |
-|isApproved |Boolean |承認されていることを表現、spotsのサブコレクションの中で利用  |
 |timeStamp |TimeStamp |  |
-|informations |Collection |サブコレクション  |
-|mySpots |Collection |サブコレクション  承認されているSpotを格納|
+|informations |Collection |Informationドキュメントを内包するサブコレクション  |
 
 ### informations（usersのサブコレクション）
 
@@ -38,7 +36,6 @@
 |images |Array  |  |
 |isActive |Boolean |  |
 |timeStamp |TimeStamp |  |
-|members |Collection |サブコレクション、Userモデルを格納  |
 
 ### tumoli
 
@@ -54,3 +51,14 @@
 |images |Array  |  |
 |isActive |Boolean |  |
 |timeStamp |TimeStamp |  |
+
+### spot-user
+
+| 名前 | 型 | 備考 |
+----|----|----
+|id |String |  |
+|spotId |String |  |
+|userId |String |  |
+|isApproved |Boolean |オーナーによる承認がなされているかどうかを表現  |
+|createdAt |TimeStamp |  |
+|updatedAt |TimeStamp |  |
